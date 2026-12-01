@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:f2c811&height=160&section=header&text=Bank+Customer+Churn+Analysis+Project&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Excel+Project&descAlignY=60&descSize=16" width="100%" alt="Bank Customer Churn Analysis Project" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/bank-customer-churn-analysis-excel/main/assets/banner.svg" width="100%" alt="bank-customer-churn-analysis-excel - animated banner" />
 
 <div align="center">
 
