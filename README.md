@@ -24,8 +24,9 @@ A dashboard of **churn behavior and key retention drivers**: churn rates, spendi
 
 ## Vault IV · The ledger
 
-<!-- IMAGE PLACEHOLDER: add dashboard screenshots here once approved for public upload. -->
-> 🖼️ Dashboard images coming soon.
+<p align="center">
+  <img src="images/dashboard-1-churn.jpg" alt="Bank customer churn dashboard" width="92%" />
+</p>
 
 <br>
 
